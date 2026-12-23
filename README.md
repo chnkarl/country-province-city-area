@@ -1,6 +1,6 @@
 # country-province-city-area
 
-中国行政区划省、市、县三级数据集（JSON），以及一套可随时重新生成该数据集的抓取工具（ZCode skill）。
+中国行政区划省、市、县三级数据集（JSON），以及一套可随时重新生成该数据集的抓取 skill。
 
 数据来源于民政部"行政区划代码发布平台"：https://dmfw.mca.gov.cn/XzqhVersionPublish.html
 
@@ -78,9 +78,9 @@ python skills/china-admin-divisions/scripts/fetch_xzqh.py --out 行政区划.jso
 - **12 位统计用码**：6 位标准码右补 6 个 `0`（如 `110101` → `110101000000`）；
 - **乡镇/街道（第 4 级，全量约 4.2 万条）**：同一接口可继续下钻，但本仓库脚本未覆盖该层级。
 
-## 作为 ZCode Skill 使用
+## 作为 Skill 使用
 
-`skills/china-admin-divisions/` 是一个标准的 ZCode skill（含 `SKILL.md` 与抓取脚本）。将其复制到项目的 `.agents/skills/` 或 `~/.agents/skills/` 目录即可；之后在对话中提到"行政区划代码""省市区数据""民政部区划平台"等需求时会自动触发，由模型按 SKILL.md 中的接口知识与校验清单完成抓取。
+`skills/china-admin-divisions/` 是一个标准的 skill（含 `SKILL.md` 与抓取脚本）。将其复制到项目的 `.agents/skills/` 或 `~/.agents/skills/` 目录即可；之后在对话中提到"行政区划代码""省市区数据""民政部区划平台"等需求时会自动触发，由模型按 SKILL.md 中的接口知识与校验清单完成抓取。
 
 ## 目录结构
 
